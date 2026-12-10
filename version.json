@@ -1,12 +1,14 @@
 {
-  "version": "1.2.0",
+  "version": "1.3.0",
   "date": "10.12.2026",
   "notes": [
-    "Güncelleme sistemi: yeni sürüm çıkınca uygulama haber verir, “Güncelle” ile yüklenir",
-    "Ayarlar > Sürüm: “Güncellemeleri denetle” düğmesi",
-    "Malzemeler: son listede fiyatı değişenler yüzdeyle gösteriliyor"
+    "Yeni ad ve kimlik: WALIYET — Maliyetini bil, kazancını yönet.",
+    "Baştan tasarlanan koyu arayüz, yeni logo ve uygulama ikonu",
+    "Yeni Genel bakış: ürün maliyetleri, maliyet yapısı ve gider grafikleri",
+    "Tablolar, formlar, pencereler ve bildirimler yenilendi; telefonda daha rahat kullanım",
+    "Verileriniz ve hesaplamalar aynen korunur"
   ],
-  "html": "dist/Maliyet-Defteri.html",
-  "apk": "dist/Maliyet-Defteri.apk",
-  "mac": "dist/Maliyet-Defteri-Mac.zip"
+  "html": "dist/WALIYET.html",
+  "apk": "dist/WALIYET.apk",
+  "mac": "dist/WALIYET-Mac.zip"
 }
