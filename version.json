@@ -1,12 +1,10 @@
 {
-  "version": "1.3.1",
+  "version": "1.4.0",
   "date": "11.12.2026",
   "notes": [
-    "Telefonda üst üste binen yazılar düzeltildi (malzeme listesi, rapor sekmeleri)",
-    "Kısa sayfalarda üst çubuğun büyümesi düzeltildi",
-    "Yükleme geçmişi telefonda düzgün görünüyor",
-    "Yeni ad ve kimlik: WALIYET — Maliyetini bil, kazancını yönet.",
-    "Yeni Genel bakış: ürün maliyetleri, maliyet yapısı ve gider grafikleri"
+    "Erişim kodu: uygulama ilk açılışta size verilen kodu ister (bir kez)",
+    "İnternet olmadan 7 gün çalışır; sonra bir kez internete bağlanmak yeterli",
+    "Ayarlar > Erişim: kodunuz ve son doğrulama zamanı"
   ],
   "html": "dist/WALIYET.html",
   "apk": "dist/WALIYET.apk",

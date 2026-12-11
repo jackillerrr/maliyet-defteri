@@ -8,6 +8,10 @@
 - **Mac:** [WALIYET-Mac.zip](https://raw.githubusercontent.com/jackillerrr/maliyet-defteri/main/dist/WALIYET-Mac.zip) — açın, “WALIYET” uygulamasını Uygulamalar klasörüne sürükleyin. İlk açılışta sağ tık > Aç.
 - **Windows / diğer:** [WALIYET.html](https://raw.githubusercontent.com/jackillerrr/maliyet-defteri/main/dist/WALIYET.html) — Chrome veya Edge ile açın.
 
+## Erişim kodu
+
+Uygulama ilk açılışta bir erişim kodu ister (ör. `WLY-XXXX-XXXX`). Kodu uygulamayı size gönderen kişiden alın. İnternetsiz 7 gün çalışır; sonra bir kez internete bağlanmak yeterlidir.
+
 ## Güncelleme
 
 Uygulama günde bir kez yeni sürüm var mı diye bakar; varsa üstte “Yeni sürüm” şeridi çıkar, **Güncelle** ile yüklenir. Ayarlar sayfasındaki **Güncellemeleri denetle** düğmesiyle elle de bakılabilir. Verileriniz güncellemede silinmez.
