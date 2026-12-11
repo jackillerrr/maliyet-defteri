@@ -5,7 +5,7 @@
 ## İndir (son sürüm)
 
 - **Android telefon:** [WALIYET.apk](https://raw.githubusercontent.com/jackillerrr/maliyet-defteri/main/dist/WALIYET.apk) — indirip açın, “Yükle”ye basın (ilk seferde “bilinmeyen kaynaklara izin ver” istenebilir).
-- **Mac:** [WALIYET-Mac.zip](https://raw.githubusercontent.com/jackillerrr/maliyet-defteri/main/dist/WALIYET-Mac.zip) — açın, “WALIYET” uygulamasını Uygulamalar klasörüne sürükleyin. İlk açılışta sağ tık > Aç.
+- **Mac:** [WALIYET-Mac.zip](https://raw.githubusercontent.com/jackillerrr/maliyet-defteri/main/dist/WALIYET-Mac.zip) — açın, “WALIYET” uygulamasını Uygulamalar klasörüne sürükleyin. İlk açılışta Mac “geliştirici doğrulanamadı” derse: Sistem Ayarları › Gizlilik ve Güvenlik › “Yine de Aç”.
 - **Windows / diğer:** [WALIYET.html](https://raw.githubusercontent.com/jackillerrr/maliyet-defteri/main/dist/WALIYET.html) — Chrome veya Edge ile açın.
 
 ## Erişim kodu

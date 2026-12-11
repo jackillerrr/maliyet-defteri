@@ -1,10 +1,10 @@
 {
-  "version": "1.4.0",
+  "version": "1.5.0",
   "date": "11.12.2026",
   "notes": [
-    "Erişim kodu: uygulama ilk açılışta size verilen kodu ister (bir kez)",
-    "İnternet olmadan 7 gün çalışır; sonra bir kez internete bağlanmak yeterli",
-    "Ayarlar > Erişim: kodunuz ve son doğrulama zamanı"
+    "Mac: WALIYET artık kendi penceresi ve simgesiyle açılır, Chrome gerekmez",
+    "Mac: PDF ve yedek dosyaları Mac’in kendi aç/kaydet pencereleriyle",
+    "Erişim kodu ve tüm verileriniz aynen korunur"
   ],
   "html": "dist/WALIYET.html",
   "apk": "dist/WALIYET.apk",
