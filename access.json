@@ -1,0 +1,24 @@
+{
+ "v": 1,
+ "not": "Yalnızca kodların SHA-256 özetleri tutulur. Bir kodu kapatmak için satırını silin ya da \"a\": 0 yapın.",
+ "codes": {
+  "cd1e74d8c3f05aedc9f5a34770c189d797f818f5710ece91e82a02abd15b2ae5": {
+   "a": 1
+  },
+  "adf0de9b75d147b2f799097f74046f6c17017683f9fc3b8dbbab85bcbd950430": {
+   "a": 1
+  },
+  "aaaf24154867fc4e5ddf8c7a8fa6fa1eb03b258aa80ab8cea3427fb2faac1283": {
+   "a": 1
+  },
+  "2782760aea430b07eb1033cd3a23d4b3049cb63b8cd918c831edb290f86a0873": {
+   "a": 1
+  },
+  "ad2421ae1eded0f9877a941ced9c3bc4566bab2090b4054500695734661a61ca": {
+   "a": 1
+  },
+  "79ad8472ece2878d85e4811bd430cfa675f81adf75d21e518c9397ed055f6691": {
+   "a": 1
+  }
+ }
+}
