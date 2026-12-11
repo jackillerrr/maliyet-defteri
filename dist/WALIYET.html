@@ -46,6 +46,7 @@
   --ease:cubic-bezier(.2,.7,.2,1);
 }
 *{box-sizing:border-box;min-width:0}
+button,.btn,.tag,.chg,.chip,.trend,.seg{min-width:auto;flex-shrink:0}
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 14px/1.5 var(--font);font-feature-settings:"cv11";-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;overflow-x:clip}
 h1,h2,h3,.num-big{font-family:var(--font-d);font-weight:600;line-height:1.2;margin:0;letter-spacing:-.01em}
@@ -202,7 +203,8 @@ select.vatq{background-color:var(--warn);color:var(--warn-ink);border-color:var(
 
 /* ---------- Sekmeler ve segment ---------- */
 .tabs{display:flex;gap:2px;flex-wrap:nowrap;overflow-x:auto;margin-bottom:20px;border-bottom:1px solid var(--line)}
-.tabs button{min-height:40px;background:transparent;border:0;border-radius:0;color:var(--mute);padding:0 14px;border-bottom:2px solid transparent;margin-bottom:-1px}
+.tabs{scrollbar-width:none}.tabs::-webkit-scrollbar{display:none}
+.tabs button{flex:none;min-height:40px;background:transparent;border:0;border-radius:0;color:var(--mute);padding:0 14px;border-bottom:2px solid transparent;margin-bottom:-1px}
 .tabs button:hover{color:var(--ink);background:transparent}
 .tabs button.on{color:var(--ink);border-bottom-color:var(--acc)}
 .seg{display:inline-flex;border:1px solid var(--line-2);border-radius:var(--r);overflow:hidden;background:var(--surface-2);padding:2px;gap:2px}
@@ -362,7 +364,7 @@ body:has(.savebar) #toast{bottom:96px}
 @media(max-width:1100px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.dgrid{grid-template-columns:1fr}}
 @media(max-width:900px){.split,.split.home{grid-template-columns:1fr}.total{position:static;order:-1}}
 @media(max-width:760px){
- .app{grid-template-columns:1fr}
+ .app{grid-template-columns:1fr;grid-template-rows:auto 1fr;align-content:start}
  .mtop{display:flex;align-items:center;gap:10px;position:sticky;top:0;z-index:25;background:rgba(9,13,11,.9);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:10px 16px;padding-top:max(10px,env(safe-area-inset-top))}
  .mtop svg{width:24px;height:24px}.mtop b{font:600 14px var(--font-d);letter-spacing:.14em}.mtop span{margin-left:auto;font-size:11.5px;color:var(--mute)}
  nav.side{position:fixed;bottom:0;top:auto;left:0;right:0;height:auto;flex-direction:row;padding:6px 4px;z-index:30;justify-content:space-around;gap:0;padding-bottom:max(6px,env(safe-area-inset-bottom));border-right:0;border-top:1px solid var(--line);background:rgba(14,20,17,.96);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);overflow:visible}
@@ -394,6 +396,7 @@ body:has(.savebar) #toast{bottom:96px}
  .stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8.5em;text-align:start;background:transparent!important}
  .stack td::before{content:attr(data-l);float:inline-start;width:8em;margin-inline-start:-8.5em;color:var(--mute);font-size:12px;white-space:normal}
  .stack td:empty{display:none}.stack td.r{text-align:start}
+ .stack td,.stack td.r{white-space:normal!important;overflow-wrap:anywhere}
  nav.side .lbl{font-size:0}nav.side .lbl::after{content:attr(data-s);font-size:10.5px}
  .monly{display:block}
  .offers.monly{display:flex}
@@ -401,8 +404,12 @@ body:has(.savebar) #toast{bottom:96px}
  .itemsT tr,.prodT tr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;padding:12px 14px;border-bottom:1px solid var(--line)}
  .itemsT td,.prodT td{border:0;padding:0!important;text-align:start}.itemsT td::before,.prodT td::before{display:none!important}
  .itemsT td:not(.mkeep),.prodT td:not(.mkeep){display:none}
- .itemsT td.mname,.prodT td.mname{grid-column:1}.itemsT td.mprice,.prodT td.mprice{grid-column:2;text-align:right}
- .itemsT td.macts{grid-column:1/3;display:flex;gap:8px;justify-content:flex-end;margin-top:8px}
+ .itemsT td.mname,.prodT td.mname{grid-column:1;min-width:0!important}.prodT td.mprice{grid-column:2;text-align:right;min-width:max-content}
+ .itemsT tr{grid-template-columns:minmax(0,1fr)}
+ .itemsT td.mprice{grid-column:1;text-align:left;white-space:normal;margin-top:8px;padding-top:8px!important;border-top:1px dashed var(--line)!important}
+ .itemsT td.mprice>span{white-space:normal}
+ .itemsT td.macts{grid-column:1}
+ .itemsT td.macts{display:flex;gap:8px;justify-content:flex-end;margin-top:10px}
  .rlines tr{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:6px 10px;align-items:center;padding:12px;border-bottom:1px solid var(--line)}
  .rlines td{border:0;padding:0}
  .rlines td.c-name{grid-column:1/3;grid-row:1}.rlines td.c-del{grid-column:3;grid-row:1}
@@ -1811,7 +1818,7 @@ views['fiyat-listesi'] = () => {
         <button class="pri" data-act="imp-pick">PDF dosyası seç</button><input type="file" id="pdfIn" accept="application/pdf,.pdf" hidden></div>
       <div class="card"><h3>Ya da metni yapıştırın</h3><p class="small mute">PDF'i açıp tümünü seçin, kopyalayın ve buraya yapıştırın. Excel'den kopyalanan tablolar da olur.</p>
         <textarea id="impText" placeholder="Kod   Malzeme adı   Birim   Fiyat"></textarea><button style="margin-top:8px" data-act="imp-text">Metni oku</button></div></div>
-      ${(S.imports || []).length ? `<h2 style="margin:26px 0 8px">Yükleme geçmişi</h2><table class="stack"><tbody>${S.imports.slice().reverse().slice(0, 20).map(x => `<tr><td>${dt(x.at)}</td><td>${h(x.file)}</td><td>${h(x.supplier || 'Elle girilmiş')}</td><td class="r">${x.updated} fiyat, ${x.added || 0} firma fiyatı, ${x.created} yeni kart</td><td class="r">${x.reverted ? '<span class="tag">Geri alındı</span>' : x.undo ? `<button class="sm" data-act="imp-undo" data-id="${x.id}">Geri al</button>` : ''}</td></tr>`).join('')}</tbody></table>` : ''}`;
+      ${(S.imports || []).length ? `<h2 style="margin:26px 0 8px">Yükleme geçmişi</h2><table class="stack"><thead><tr><th>Tarih</th><th>Dosya</th><th>Firma</th><th class="r">Sonuç</th><th></th></tr></thead><tbody>${S.imports.slice().reverse().slice(0, 20).map(x => `<tr><td>${dt(x.at)}</td><td>${h(x.file)}</td><td>${h(x.supplier || 'Elle girilmiş')}</td><td class="r">${x.updated} fiyat, ${x.added || 0} firma fiyatı, ${x.created} yeni kart</td><td class="r">${x.reverted ? '<span class="tag">Geri alındı</span>' : x.undo ? `<button class="sm" data-act="imp-undo" data-id="${x.id}">Geri al</button>` : ''}</td></tr>`).join('')}</tbody></table>` : ''}`;
   const rows = st.rows, mats = S.items.filter(i => i.kind === 'material').sort((a, b) => a.name.localeCompare(b.name, 'tr'));
   const canApply = r => r.on && r.itemId && (r.price != null || (r.ask && r.itemId === 'new'));
   const sel = rows.filter(canApply), asks = rows.filter(r => r.ask).length;
@@ -2347,7 +2354,7 @@ function reportEvents(a, t){
 // ===================== Sürüm ve güncelleme =====================
 // Yeni sürümler GitHub'daki depoda durur (version.json + dosyalar). Uygulama kendiliğinden güncellenmez:
 // günde en fazla bir kez kontrol eder, yeni sürüm varsa şerit gösterir; kullanıcı "Güncelle" derse güncellenir.
-const APP_VERSION = '1.3.0';
+const APP_VERSION = '1.3.1';
 const UPDATE_BASE = 'https://raw.githubusercontent.com/jackillerrr/maliyet-defteri/main/';
 const UPDATE_PAGE = 'https://github.com/jackillerrr/maliyet-defteri';
 const verCmp = (a, b) => { const x = String(a).split('.').map(Number), y = String(b).split('.').map(Number); for (let i = 0; i < Math.max(x.length, y.length); i++) { const d = (x[i] || 0) - (y[i] || 0); if (d) return d > 0 ? 1 : -1; } return 0; };
